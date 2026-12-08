@@ -12,7 +12,7 @@
 <body>
 <h1>Privacy Policy</h1>
 <p>Green Moon Consulting (Joseph Cook) - for the apps <b>Online AI</b> (greenmoon.online.ai), <b>MB Assistant</b>
-(greenmoon.mbassistant), <b>Ping</b> (greenmoon.ping) and <b>Chime Clock</b> (greenmoon.chimeclock).
+(greenmoon.mbassistant), <b>Ping</b> (greenmoon.ping), <b>Chime Clock</b> (greenmoon.chimeclock) and <b>Sofie</b> (greenmoon.sofie).
 Last updated December 7, 2026.</p>
 
 <h2>What the apps do</h2>
@@ -24,8 +24,37 @@ announce) and, if you enter your own Tailscale access key, the devices on your T
 only on the phone (not backed up) and is sent only to Tailscale to read that list.</p>
 <p><b>Chime Clock</b> plays a clock chime on the phone. It works entirely on the phone and sends nothing anywhere.</p>
 
-<h2>Data collected</h2>
-<p>The apps do not collect personal data for Green Moon Consulting or anyone else. What you type or choose in an app
+<h2>Sofie</h2>
+<p><b>Sofie</b> (greenmoon.sofie) is a family assistant and parental control. It works only with the Sofie server the
+family runs in its own home, reached over the home network or the family's private Tailscale network, and does
+nothing without it. Nothing is sent to Green Moon Consulting or anyone else.</p>
+<p>What Sofie sends, and only to the family's own home server:</p>
+<ul>
+<li>What you ask Sofie: the sound while the talk button is held (written down on the home server), or the words you
+type; the chat is kept in the chat history on that server, where parents can delete it.</li>
+<li>To-do lists you make in the app.</li>
+<li>Parental control, only after a parent agrees on the app's own "Sofie's parental control" screen: which app is on
+the screen (the child lock, through Android's accessibility service - it does not read what is typed, messages or
+passwords), the time spent in each app today (usage access), and where the phone is when a parent asks (location,
+also when the app is closed - one location per request, not tracked).</li>
+<li>Face ID: while a parent signs in by face, pictures from the front camera, compared with the parents' saved
+pictures on the home server; pictures that don't match are not kept.</li>
+<li>Calendar events, only if a parent chooses to use the phone's Google Calendar for Sofie's schedule.</li>
+<li>The device's name, its network addresses, battery, storage, model and app version, so the home server knows
+which device it is.</li>
+</ul>
+<p>The home server may ask public services for an answer on the family's behalf (a web search, the weather, a radio
+station list) with the question only. No data is sold or used for advertising. Sofie contains no ads, analytics or
+tracking code. All of it travels encrypted (https).</p>
+<p><b>Permissions:</b> microphone (talk), camera (a parent's Face ID), location including background (a parent's
+Location request), usage access and accessibility service (the child lock and time spent), calendar (Sofie's schedule,
+optional), notifications (reminders and alerts), running in the background and after restart (so the parental
+control keeps working).</p>
+<p><b>Deleting data:</b> uninstalling Sofie removes what it stored on the device; parents delete chats in Sofie's
+Settings &gt; Chat history, or email the address below.</p>
+
+<h2>Data collected (Online AI, MB Assistant, Ping, Chime Clock)</h2>
+<p>These apps do not collect personal data for Green Moon Consulting or anyone else. What you type or choose in an app
 goes only to the family's own home computer. If an app crashes, a short error report (the error text and the app
 version) is sent to that same home computer so it can be fixed.</p>
 <p>No data is sold, shared with third parties, or used for advertising. The apps contain no ads, analytics or tracking
